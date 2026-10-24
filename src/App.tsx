@@ -18,7 +18,7 @@ import WhatsaAppButton from "./components/WhatsaAppButton";
 function App() {
   return (
 <>
-   <Toaster/>
+   <Toaster position="top-right" richColors/>
    <Sooner/>
     <BrowserRouter>
     <Routes>
