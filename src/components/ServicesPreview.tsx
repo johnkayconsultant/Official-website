@@ -6,7 +6,7 @@ import { ShieldCheck } from 'lucide-react';
 
 const ServicesPreview = () => {
   return (
-    <section className="px-5 md:px-10 lg:px-20 py-5 bg-[#f2f7f4]"> 
+    <section className="px-5 md:px-10 lg:px-20 py-15 bg-[#f2f7f4]"> 
       <div className="max-w-7xl mx-auto text-center">
 
         <h2 className="text-xl md:text-2xl lg:text-4xl text-green-700 font-bold mt-10">Core Registration Services</h2>
