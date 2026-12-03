@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { House,ArrowRight,ShieldCheck,ChartNoAxesCombined,Landmark  } from 'lucide-react';
 import Header from '@/components/Header';
 import WhatsaAppButton from "@/components/WhatsaAppButton";

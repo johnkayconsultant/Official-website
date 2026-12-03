@@ -1,8 +1,7 @@
 import Footer from '@/components/Footer'
 import Header from '@/components/Header'
-import React from 'react'
 import { BriefcaseBusiness,Briefcase } from 'lucide-react';
-import adsvideo from "../assets/adsvideo.mp4";
+import adsvideo from "@/assets/adsvideo.mp4";
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
@@ -27,11 +26,17 @@ const Services = () => {
            <p className='mt-8'>From initial business registration to post-incorporation compliance, we provide end-to-end,<br/>legal solutions to protect and grow your Nigerian business.</p>
         </div>
                       {/* VIDEO */}
-            <div className="py-20 rounded-xl">
-               <video controls>
-              <source src="src/assets/adsvideo.mp4" type="video/mp4"/>
-              </video>
-            </div>
+           <div className="py-10 md:py-20">
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  className="w-full max-h-[500px] object-cover rounded-xl shadow-lg"
+                >
+                  <source src={adsvideo} type="video/mp4" />
+                  Your browser does not support HTML video.
+                </video>
+              </div>
 
 
          

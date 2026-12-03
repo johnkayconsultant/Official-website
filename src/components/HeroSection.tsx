@@ -1,4 +1,4 @@
-import React from 'react';
+
 import ai_image from "../assets/ai_image.jpg";
 import { Button } from './ui/button';
 import { ArrowRight,Check } from 'lucide-react';

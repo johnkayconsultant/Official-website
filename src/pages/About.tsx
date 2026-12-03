@@ -1,4 +1,4 @@
-import React from 'react';
+
 import about from "../assets/about.png";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";

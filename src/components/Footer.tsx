@@ -1,4 +1,4 @@
-import React from 'react';
+
 import website_logo from "../assets/website_logo.png";
 import { ShieldCheck } from 'lucide-react';
 import { FaFacebookF, FaLinkedin} from "react-icons/fa";
